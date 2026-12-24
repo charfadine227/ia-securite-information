@@ -1,7 +1,9 @@
 """Configuration commune de la plateforme XAI-Sentinel."""
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+_HERE = Path(__file__).resolve().parent
+# Fonctionne que les fichiers soient dans src/ ou tous à la racine du dépôt
+ROOT = _HERE if (_HERE / "app.py").exists() else _HERE.parent
 DATA_DIR = ROOT / "data"
 MODELS_DIR = ROOT / "models"
 REPORTS_DIR = ROOT / "reports"
