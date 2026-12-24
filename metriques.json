@@ -1,0 +1,45 @@
+{
+  "n_flux_total": 58800,
+  "n_train": 40740,
+  "n_test": 17460,
+  "accuracy": 0.9815578465063001,
+  "f1_macro": 0.94899499272156,
+  "par_classe": {
+    "BENIGN": {
+      "precision": 0.9922491746806373,
+      "rappel": 0.9847578347578347,
+      "f1": 0.988489311503539
+    },
+    "Botnet": {
+      "precision": 1.0,
+      "rappel": 0.9972222222222222,
+      "f1": 0.9986091794158554
+    },
+    "BruteForce": {
+      "precision": 1.0,
+      "rappel": 0.9984126984126984,
+      "f1": 0.9992057188244639
+    },
+    "DDoS": {
+      "precision": 0.9786839666357738,
+      "rappel": 0.9777777777777777,
+      "f1": 0.9782306623436776
+    },
+    "PortScan": {
+      "precision": 1.0,
+      "rappel": 1.0,
+      "f1": 1.0
+    },
+    "WebAttack": {
+      "precision": 0.6583184257602862,
+      "rappel": 0.8177777777777778,
+      "f1": 0.7294350842418236
+    }
+  },
+  "zero_day_detectes_modele_supervise_seul": 0.0,
+  "zero_day_detectes_plateforme_hybride": 1.0,
+  "taux_fausses_alertes_trafic_normal": 0.020156695156695156,
+  "latence_moyenne_ms": 28.93648418499822,
+  "latence_p95_ms": 46.269266100006234,
+  "seuil_anomalie": 0.5829292020826246
+}
